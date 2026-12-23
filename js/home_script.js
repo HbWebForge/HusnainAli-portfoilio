@@ -346,7 +346,7 @@ if (contactForm) {
         
         // Add WhatsApp button
         const whatsappBtn = document.createElement('a');
-        whatsappBtn.href = 'https://wa.me/+923442005467?text=Hi%20Husnain!%20I%20just%20sent%20you%20a%20message%20through%20your%20portfolio.%20Let%20me%20know%20when%20you%20get%20a%20chance%20to%20review%20it!';
+        whatsappBtn.href = 'https://wa.me/+923056303807?text=Hi%20Husnain!%20I%20just%20sent%20you%20a%20message%20through%20your%20portfolio.%20Let%20me%20know%20when%20you%20get%20a%20chance%20to%20review%20it!';
         whatsappBtn.target = '_blank';
         whatsappBtn.className = 'whatsapp-link';
         whatsappBtn.innerHTML = '<i class="fab fa-whatsapp"></i> Connect on WhatsApp';
@@ -406,7 +406,7 @@ function sendEmailVisFallback(name, email, subject, message, submitBtn, original
       
       // Add WhatsApp button
       const whatsappBtn = document.createElement('a');
-      whatsappBtn.href = 'https://wa.me/+923442005467?text=Hi%20Husnain!%20I%20just%20sent%20you%20a%20message%20through%20your%20portfolio.%20Let%20me%20know%20when%20you%20get%20a%20chance%20to%20review%20it!';
+      whatsappBtn.href = 'https://wa.me/+923056303807?text=Hi%20Husnain!%20I%20just%20sent%20you%20a%20message%20through%20your%20portfolio.%20Let%20me%20know%20when%20you%20get%20a%20chance%20to%20review%20it!';
       whatsappBtn.target = '_blank';
       whatsappBtn.className = 'whatsapp-link';
       whatsappBtn.innerHTML = '<i class="fab fa-whatsapp"></i> Connect on WhatsApp';
